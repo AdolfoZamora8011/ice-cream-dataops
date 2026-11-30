@@ -1,0 +1,6 @@
+- externalId: ds_icapi
+  name: icapi_dm_space
+  description: This dataset contains asset data for the Ice cream factory location.
+  writeProtected: false
+  metadata:
+    origin: cognite-toolkit
